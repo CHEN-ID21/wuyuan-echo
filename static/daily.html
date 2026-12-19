@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#f9f6eb">
+    <title>每日挑战 · 雾渊回响</title>
+    <link rel="icon" href="/static/assets/guardian.svg">
+    <link rel="stylesheet" href="/static/css/dungeon.css">
+    <link rel="stylesheet" href="/static/css/daily.css">
+    <script src="/static/js/hunt.js" defer></script>
+    <script src="/static/js/daily.js" defer></script>
+</head>
+<body>
+<main class="daily">
+    <header class="game-header">
+        <div class="brand">
+            <i data-icon="compass"></i>
+            <div><p class="eyebrow">每日挑战</p><h1 id="mode-title">双影追猎</h1></div>
+        </div>
+        <div class="header-actions">
+            <a id="switch-mode" href="?mode=classic">经典寻金</a>
+            <button id="restart" disabled><i data-icon="restart"></i>重走</button>
+            <a href="/">返回冒险</a>
+        </div>
+    </header>
+    <div class="daily-layout">
+        <section aria-label="寻宝地图">
+            <div class="stats">
+                <span>剩余 <b id="steps">—</b> 步</span>
+                <span><i data-icon="heart"></i>生命 <b id="hp">—</b></span>
+                <span><i data-icon="gold"></i>金币 <b id="gold">—</b></span>
+                <span><i id="objective-icon" data-icon="key"></i><b id="key">未获得</b></span>
+            </div>
+            <div class="grid-board" id="map" aria-label="寻宝地图，点击相邻格或按方向键移动"></div>
+            <div class="hunt command" hidden>
+                <button id="power" disabled aria-pressed="false"></button>
+                <span id="power-note"></span>
+            </div>
+            <p id="message" role="status">正在读取今日地图…</p>
+            <div class="legend classic">
+                <span><i data-icon="traveler"></i>你</span>
+                <span><i data-icon="gold"></i>+10</span>
+                <span><i data-icon="chest"></i>+25</span>
+                <span><i data-icon="trap"></i>生命 −1</span>
+                <span><i data-icon="wall"></i>石墙</span>
+                <span><i data-icon="door"></i>出口</span>
+            </div>
+            <div class="legend hunt" hidden>
+                <span><i data-icon="ghost"></i>追影 −2</span>
+                <span><i data-icon="abyss"></i>守望者 −1</span>
+                <span><i data-icon="trap"></i>陷阱 −1</span>
+                <span><i data-icon="door"></i>出口</span>
+            </div>
+        </section>
+        <aside>
+            <div class="intro">
+                <div><time id="date"></time><h2 id="objective">取钥，寻金，逃离。</h2></div>
+                <img src="/static/assets/keep.svg" alt="">
+            </div>
+            <p class="rules classic">22 步内拿到钥匙并抵达右上角出口。宝物和陷阱各触发一次。可反复挑战，地图每天北京时间零点更新。</p>
+            <section class="hunt" hidden>
+                <p class="rules">点亮任意两座祭坛，前往右上角出口。集齐三印额外获得 <strong>60 分</strong>。</p>
+                <div class="seals">
+                    <span id="life"><i data-icon="heart"></i>生命 +2</span>
+                    <span id="sand"><i data-icon="hourglass"></i>步数 +4</span>
+                    <span id="spark"><i data-icon="energy"></i>技能 +1</span>
+                </div>
+                <div class="role-select" aria-label="选择职业">
+                    <button data-role="ranger"><i data-icon="leap"></i>游侠</button>
+                    <button data-role="guardian"><i data-icon="shield"></i>守卫</button>
+                    <button data-role="mage"><i data-icon="hourglass"></i>术士</button>
+                </div>
+                <p id="role-note"></p>
+                <div class="forecast">
+                    <h2>下一步</h2>
+                    <p id="forecast"></p>
+                    <details>
+                        <summary>移动与计分规则</summary>
+                        <p>点绿框或按方向键移动，按空格切换技能。选择职业后随时可重走。技能在下一次有效移动时消耗。</p>
+                        <p>追影朝你上一步所在的位置前进。踏入它所在格或即将抵达的格子会受到 2 点伤害，随后它退散 3 步。守望者交替攻击十字和斜线，最远 4 格，石墙可遮挡。红色数字显示落点总伤害。</p>
+                        <p>金币 +10，宝箱 +25。陷阱与祭坛各触发一次，生命上限为 5。落点先结算祭坛，再结算伤害。北京时间零点换图，两个模式独立计分。</p>
+                    </details>
+                </div>
+            </section>
+            <p class="formula">得分 = 金币 + 剩余步数 × 3 + 生命 × 5</p>
+            <section class="ranking" id="ranking">
+                <div class="rank-header"><h2>今日排行榜</h2><button id="refresh">刷新</button></div>
+                <p id="personal"></p>
+                <p id="rank-status" role="status"></p>
+                <ol id="scores"></ol>
+            </section>
+        </aside>
+    </div>
+</main>
+<dialog id="result" aria-labelledby="result-title">
+    <p class="eyebrow">每日挑战</p>
+    <h2 id="result-title"></h2>
+    <p id="breakdown"></p>
+    <form id="submit-score">
+        <label for="nickname">上榜昵称</label>
+        <input id="nickname" maxlength="12" required pattern="[a-zA-Z0-9_一-鿿\-]{1,12}" title="1 至 12 个汉字、字母、数字、下划线或短横线" autocomplete="off">
+        <button id="send" type="submit">提交成绩</button>
+    </form>
+    <p id="feedback" role="status"></p>
+    <div class="result-actions">
+        <button id="retry">再试一次</button>
+        <button id="review">查看路线</button>
+        <button id="to-ranking">看榜</button>
+    </div>
+</dialog>
+</body>
+</html>

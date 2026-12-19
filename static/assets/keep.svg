@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" fill="#183d38">
+  <defs>
+    <path id="fir" d="M0 0l2 13 3 5-3-1 5 9-4-1 7 11-6-2 4 7 4 4-7-2 10 13-8-3 10 12-15-4v9h-4v-9l-14 4 10-12-8 3 9-13-7 2 8-11-6 2 7-11-4 1 5-9-3 1 3-5z"/>
+    <g id="grove">
+      <use href="#fir" transform="translate(0 28) scale(.55)"/>
+      <use href="#fir" transform="translate(11 16) scale(.72)"/>
+      <use href="#fir" transform="translate(23 30) scale(.55)"/>
+      <use href="#fir" transform="translate(33 3) scale(.94)"/>
+      <use href="#fir" transform="translate(45 17) scale(.8)"/>
+      <use href="#fir" transform="translate(58 29) scale(.58)"/>
+    </g>
+    <g id="spire">
+      <path d="M-9 0v-36l-3-3h2l5-13L0-76l5 24 5 13h2l-3 3V0z"/>
+      <path fill="#f9f6eb" d="M-9-39h17l-13 2v34h-3v-33zM0-62l-1 20h-5zm0 35 1-4 1 4v9H0z"/>
+    </g>
+  </defs>
+  <circle cx="415" cy="88" r="61" fill="#d96845"/>
+  <!-- The ridgeline is broken into planes of paper and pale ink. -->
+  <path fill="#cbd3c4" d="M6 180l66-22 16-11 17-1 28-18 9 2 37-35 13 10 13 16 8-1 20 17 61-30 31 4 65 33 35-23 17-3 36-30 11 2 33-28 18 23 10 3 50 43v59H6z"/>
+  <path fill="#f9f6eb" d="M82 161l51-33-11 13 16-6 41-40-19 28 9-3-29 22 11-14zm97-66 13 10 13 16 8-1 20 17-29-12-14-16 2 9zm231 42 34-17 34-32-9 15 18-8 35-33-18 28 9-4-35 28 7-11-19 6 5-9-23 23zm112-75 18 23 10 3 50 43-45-30-17-7 2 8zM3 178l140-19-33 10 147-24-23 23 202-24 104-34-14 44-26 36H0z"/>
+  <path fill="#88a598" d="M47 182l69-20 13 1 34-14 13-2 32-20 30 18 43-17 93 21 50-19 32-8 41-21 18 15 17 4 38-22 30 15v64z"/>
+  <path fill="#f9f6eb" d="M96 175l112-48-18 16 10-2-68 29 106-25-64 28zm332-38 69-36-15 16 9-3-42 20 3-6zm54 13 50-30 38-22-27 22 19-7z"/>
+  <g fill="#577e70">
+    <use href="#grove" transform="translate(154 137) scale(.59)"/>
+    <use href="#grove" transform="translate(193 143) scale(.43)"/>
+    <use href="#grove" transform="translate(453 118) scale(.7)"/>
+    <use href="#grove" transform="translate(493 126) scale(.5)"/>
+    <path d="M42 190l72-12 65-16 61 3 166-10 50-9 61 2 83-40v82z"/>
+  </g>
+  <path fill="#f9f6eb" d="M16 186l184-16-39 9 123-12-51 23H16zm389-17 123-21-63 17 52-5-39 16z"/>
+  <!-- Citadel -->
+  <use href="#spire" transform="translate(286 146) scale(.82 .92)"/>
+  <use href="#spire" transform="translate(316 122) scale(.9 1.18)"/>
+  <use href="#spire" transform="translate(365 122) scale(.82 1.02)"/>
+  <use href="#spire" transform="translate(391 144) scale(.93 .82)"/>
+  <path d="M258 149v-22h-2v-4l6-18 6 18v3h-2v6l17-7 12-8V97l5-1 10-34 7 34 9-6V66l13-50 13 50v27l7 10 14-19 9 26v20l19 4v-16l5-20 6 20v34z"/>
+  <path d="M338 32V2h1v3c11-4 16 6 33 1-14 11-18 0-33 8v18zM303 99h10l5 4 21-22 22 23 9-3 2 24 28 20-94 5z"/>
+  <path fill="#f9f6eb" d="M339 28l-8 35h-3zm-16 37h28l-17 3v16l-6 7V68zm15 8 1-4 1 4v7h-2zm6 0 1-4 1 4v9h-2zm-35 1-8 21h4zm-13 24h18l-12 2v20l-5 5zm15 6 1-4 1 4v7h-2zm8 4 20-23 20 22-20-18zm10 17v-20l9-12-4 12v20zm12-17 2-6 2 6v9h-4zm25-5 7-16-3 16zm-2 2h17l-12 2v17l-4-2zm-94 30 27-12-8 8-20 8zm-11-11h6l-4 2v16h-2zm144-5h5l-4 3v18h-1z"/>
+  <path d="M123 190l41-7 20 1 39-14 5-10 13-2 8-12 14 1 19-8 31-4 1-16h5v4h5v-4h5v4h15v-4h5v4h5v-4h5v15l26 4 23 7 8 9 14 3 11 14 42 10 73 9z"/>
+  <path fill="#f9f6eb" d="M331 144v-7q0-6 6-10 6 4 6 10v7zm-4 2h20l4 2h-27zm-6 5h33l4 2h-41zm-8 5h48l-5 2h-47zm-8 6h45l-4 2h-46zm-9 7h45l4 2h-54zm-11 8h64l7 3h-77zm-13 10h94l6 3H264zm-67-9 38-15-7 9 19-14 26-16-26 22 3-7-17 16zm52 0 37-33 11-3-20 16 4-7zm54-53h17l-10 2v10l-3 2v-12zm49 11 25 3 12 11-19-9 6 6zm15 15 37 15-20-4 18 9-29-9zm-15 14 16 4 19 12-27-10 11 3z"/>
+  <use href="#grove" transform="translate(207 115) scale(.8)"/>
+  <use href="#grove" transform="translate(418 135) scale(.57)"/>
+  <use href="#grove" transform="translate(78 137) scale(.8)"/>
+  <use href="#grove" transform="translate(119 158) scale(.53)"/>
+  <use href="#grove" transform="translate(483 134) scale(.88)"/>
+  <use href="#grove" transform="translate(524 90) scale(1.25)"/>
+  <use href="#fir" transform="translate(580 64) scale(1.7)"/>
+  <path d="M20 190l89-10 40 10zm404 0 71-13 29-11 76-15v39zM157 73q7-2 11 3 2-6 11-7-8 3-10 10-5-5-12-6zm36-16q6-1 9 2 3-5 10-5-6 2-10 8-4-4-9-5zm17 25q4-2 8 1 2-4 8-4-6 2-8 7-4-4-8-4zm222-52q5-2 10 2 1-5 10-7-7 4-9 10-6-5-11-5z"/>
+</svg>

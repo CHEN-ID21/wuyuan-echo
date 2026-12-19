@@ -1,0 +1,26 @@
+services:
+  redis:
+    image: redis:7.4-alpine
+    ports:
+      - "127.0.0.1:6379:6379"
+    command: ["redis-server", "--save", "", "--appendonly", "no", "--maxmemory", "64mb", "--maxmemory-policy", "allkeys-lru"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+  app:
+    build: .
+    ports:
+      - "${PORT:-8000}:${PORT:-8000}"
+    environment:
+      PORT: ${PORT:-8000}
+      REDIS_URL: redis://redis:6379/0
+      DUNGEON_DB_PATH: /data/dungeon.db
+    volumes:
+      - dungeon-data:/data
+    depends_on:
+      - redis
+
+volumes:
+  dungeon-data:

@@ -1,0 +1,7 @@
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+gunicorn>=21.2.0
+sqlalchemy>=2.0.28
+redis>=5.2,<7
+pydantic>=2.7.4,<3.0.0
+pywebview>=5.0

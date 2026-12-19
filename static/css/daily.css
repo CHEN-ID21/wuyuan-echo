@@ -1,0 +1,169 @@
+[hidden] { display: none !important; }
+.daily {
+    width: min(calc(100% - 64px), clamp(780px, 100dvh + 130px, 1000px));
+    margin: auto;
+    padding: clamp(16px, 3.4vh, 42px) 0;
+}
+.daily-layout { display: grid; grid-template-columns: 1.62fr 1fr; gap: clamp(32px, 5vw, 68px); }
+.header-actions a {
+    text-decoration: none;
+    color: var(--ink);
+    padding: 8px 14px;
+    border: 1px solid;
+    font-size: 13px;
+}
+.header-actions a:hover, #send { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.header-actions a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.stats, .legend, .stats span, .legend span, .rank-header, .intro, .result-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+}
+.stats { margin-bottom: 14px; }
+.stats b { font-size: 18px; }
+#key { font-size: 14px; }
+[data-icon="heart"], [data-icon="trap"], .danger, #feedback { color: var(--accent); }
+[data-icon="gold"], [data-icon="chest"] { color: #905c15; }
+#map { background: var(--line); }
+#map .tile { font-size: 4.8cqw; }
+#map .tile.trap { background: #f6e3d4; color: var(--accent); }
+#map .tile.wall { background: #365950; color: #afc5b3; }
+#map .tile.gold, #map .tile.chest { background: #f8edcc; color: #8b580e; }
+#map .tile.key, #map .tile.door { background: #dfd4ae; color: var(--ink); }
+#map .tile.door.open { background: #afe0bd; }
+#map .tile.visited { background: #dbe5d8; }
+#map .visited::after { content: ""; width: 4px; height: 4px; background: #79988b; }
+#map .tile.current { background: var(--ink); color: var(--paper); }
+#map .tile.current .icon { width: 1.55em; height: 1.55em; }
+#map .tile:enabled { outline: 2px solid #28745b; outline-offset: -3px; }
+#map .tile:enabled:is(:hover,:focus-visible) { background: var(--ink); color: var(--paper); outline-color: var(--paper); }
+#map .tile:enabled:focus-visible { outline-color: #eabe74; }
+#message { margin: 12px 0; min-height: 1.8em; }
+#message button { font-size: 12px; margin-left: 8px; padding: 2px 8px; }
+.legend { color: var(--muted); font-size: 13px; }
+.intro { align-items: end; border-bottom: 1px solid; }
+.intro > div { flex: none; padding-bottom: 12px; }
+.intro img { width: 44%; min-width: 0; }
+time { color: var(--accent); letter-spacing: .12em; font-size: 12px; }
+h2 { font-size: 20px; }
+.intro h2 { font-size: 17px; margin-top: 5px; }
+.rules { margin: 16px 0 10px; line-height: 1.9; }
+.formula, #rank-status, #personal { color: var(--muted); font-size: 13px; }
+.ranking { border-top: 1px solid var(--line); margin-top: 20px; padding-top: 16px; }
+.rank-header button { padding: 4px 12px; font-size: 12px; }
+#personal { color: var(--accent); margin-top: 12px; }
+#scores { margin: 10px 0 0; padding: 0; list-style: none; }
+#scores li {
+    display: grid;
+    grid-template-columns: 24px 1fr auto auto;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 5px;
+    border-top: 1px solid var(--line);
+    font-size: 13px;
+}
+#scores li.mine { color: var(--accent); font-weight: bold; }
+#scores li b { font: bold 16px Georgia, serif; }
+#scores li small { color: var(--muted); }
+#scores li span { overflow-wrap: anywhere; }
+dialog {
+    width: min(420px, calc(100% - 28px));
+    padding: 28px;
+    color: var(--ink);
+    background: var(--paper);
+    border: 1px solid;
+}
+dialog::backdrop { background: #0f302b99; }
+dialog h2 { font-size: 26px; margin: 10px 0; }
+#submit-score { display: grid; grid-template-columns: 1fr auto; gap: 6px; margin-top: 16px; }
+#submit-score label { grid-column: 1 / -1; }
+#nickname { font: inherit; color: inherit; border: 1px solid; border-radius: 0; background: none; min-width: 0; padding: 8px; }
+#feedback { margin-top: 12px; }
+.result-actions { margin-top: 22px; }
+.result-actions button { flex: 1; padding: 8px 2px; }
+@media (max-width: 770px) {
+    .daily { width: min(100% - 28px, 520px); padding: 14px 0; }
+    .daily-layout { grid-template-columns: 1fr; gap: 20px; }
+    .header-actions a { padding: 7px; font-size: 12px; }
+    .stats, #key, #message { font-size: 12px; }
+    .stats b { font-size: 15px; }
+    .stats { margin-bottom: 8px; }
+    #message { margin: 8px 0; }
+    .legend { font-size: 11px; gap: 2px; }
+    .legend span { gap: 2px; }
+    .intro img { max-width: 180px; }
+    .rules { margin: 8px 0; }
+    dialog { padding: 18px; }
+}
+
+/* 双影追猎 */
+.pursuit .daily {
+    width: min(calc(100% - 56px), clamp(820px, 100dvh + 115px, 1010px));
+    padding-block: 18px;
+}
+.pursuit .daily-layout { grid-template-columns: minmax(0, 1.46fr) minmax(305px, 1fr); gap: clamp(30px, 5vw, 56px); }
+.pursuit .game-header { margin-bottom: 14px; }
+.pursuit .rules { margin: 12px 0; }
+.pursuit .rules strong { color: var(--accent); }
+.pursuit .intro img { width: 40%; }
+.pursuit .ranking { padding-top: 12px; margin-top: 14px; }
+.pursuit .formula { margin-top: 8px; }
+.pursuit #message { margin: 8px 0; font-size: 13px; }
+#map .tile.eye, #map .tile.ghost { color: var(--paper); background: #863a2a; }
+#map .tile.ghost::after { display: none; }
+#map .tile.occupied .icon:first-child { position: absolute; top: 5%; left: 6%; width: .6em; height: .6em; }
+#map .tile.life, #map .tile.sand, #map .tile.spark { background: #c2e2cb; color: #11553f; }
+#map .tile:is(.life,.sand,.spark)::before {
+    position: absolute;
+    content: "";
+    inset: 10%;
+    border: 1px solid currentColor;
+}
+#map .tile.danger-zone:not(.ghost,:hover) { background: #f4d6bf; }
+#map .tile.pounce { border: 2px dashed var(--accent); }
+#map .tile .threat {
+    position: absolute;
+    bottom: 2px;
+    right: 2px;
+    background: #a13e29;
+    color: var(--paper);
+    font-size: clamp(9px, 2.1cqw, 12px);
+    font-weight: bold;
+    padding: 1px 3px;
+    line-height: 1.2;
+}
+#map .protected .threat { background: var(--ink); }
+.command, .seals, .seals span, .role-select button, #power { display: flex; align-items: center; gap: 6px; }
+.command { margin-top: 12px; gap: 14px; }
+#power { font-size: 13px; min-width: 120px; justify-content: center; }
+#power:disabled { color: var(--muted); border-color: var(--line); }
+#power-note, #role-note, .forecast p { font-size: 13px; color: var(--muted); }
+.seals { justify-content: space-between; margin-bottom: 18px; font-size: 13px; }
+.seals span { border-bottom: 1px solid var(--line); padding: 4px 2px; }
+.seals span.lit { background: var(--ink); color: var(--paper); padding-inline: 5px; }
+.seals .lit i { color: inherit; }
+.role-select { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.role-select button { padding: 8px 4px; justify-content: center; }
+#role-note { margin: 8px 0 14px; min-height: 3.3em; }
+.forecast { border-top: 1px solid var(--line); padding-top: 12px; }
+.forecast h2 { font-size: 17px; }
+.forecast p { margin: 6px 0; }
+@media (max-width: 770px) {
+    .pursuit .daily { width: min(calc(100% - 28px), 520px); padding-top: 12px; }
+    .pursuit .daily-layout { display: flex; flex-direction: column; gap: 0; }
+    .pursuit aside, .pursuit aside > .hunt { display: contents; }
+    .pursuit .role-select { order: -1; margin-bottom: 8px; }
+    .pursuit .role-select button { padding-block: 5px; font-size: 13px; }
+    .pursuit .intro { margin-top: 18px; }
+    .pursuit .seals, .pursuit #role-note { margin-bottom: 8px; min-height: unset; }
+    .pursuit .command { margin-top: 8px; }
+    .pursuit #message { min-height: unset; font-size: 12px; }
+    .pursuit .game-header { margin-bottom: 9px; }
+    .pursuit #map .tile .icon { width: 1.05em; height: 1.05em; }
+    .pursuit #map .tile .threat { font-size: 9px; bottom: 1px; right: 1px; padding: 0 2px; }
+    .pursuit #map .tile:has(.threat) .icon:last-of-type { transform: translate(-2px, -2px); }
+}
+@media (max-width: 365px) {
+    .daily .header-actions :is(button,a) { padding-inline: 4px; }
+}

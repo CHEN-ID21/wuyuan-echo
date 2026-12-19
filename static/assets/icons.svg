@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3.6 12C-2 5.5 6.8-.3 12 6 17.2-.3 26 5.5 20.4 12Z"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="m12 2 9 4-1 8q-1 4-8 8-7-4-8-8L3 6zM12 6v12"/></symbol>
+  <symbol id="sword" viewBox="0 0 24 24"><path d="m7 14 11-11 4-1-1 4-11 11m-6-6 9 9m-5-4-5 5m-1-2 3 3"/></symbol>
+  <symbol id="energy" viewBox="0 0 24 24"><path d="M14 1 4 14h7l-1 9 10-13h-7z"/></symbol>
+  <symbol id="gold" viewBox="0 0 24 24"><ellipse cx="9" cy="7" rx="7" ry="3"/><path d="M2 7v10c0 2 6 4 10 2M16 7v3M2 12q3 3 8 2"/><circle cx="17" cy="15.5" r="5.5"/><path d="M17 14v3"/></symbol>
+  <symbol id="potion" viewBox="0 0 24 24"><path d="M8 2h8v3H8zM10 5v4a7 7 0 1 0 4 0V5M5 15c5-4 9 3 14-1m-10 3 1 1"/></symbol>
+  <symbol id="bomb" viewBox="0 0 24 24"><path d="m12 7 2-3 5 4-2 3a8 8 0 1 1-5-4zm4-2q2-4 5-2M6 14l2-3"/></symbol>
+  <symbol id="key" viewBox="0 0 24 24"><circle cx="7.5" cy="8" r="5.5"/><path d="m12 12 9 9m-2-2 3-3m-6 0 2-2M6 7l1-1"/></symbol>
+  <symbol id="door" viewBox="0 0 24 24"><path d="M4 21V10q0-5 8-8 8 3 8 8v11M2 21h20M8 21V10l4-4 4 4v11m-3-6h1"/></symbol>
+  <symbol id="chest" viewBox="0 0 24 24"><path d="M2 20V9l3-4h14l3 4v11zM2 11h8m4 0h8M6 5v15M18 5v15m-8-10h4v5h-4z"/></symbol>
+  <symbol id="shop" viewBox="0 0 24 24"><path d="M4 12v9h16v-9M2 9l3-6h14l3 6q0 6-5 2-3 4-5 0-2 4-5 0-5 4-5-2zM7 11l2-8m3 0v8m5 0-2-8M9 21v-6h6v6"/></symbol>
+  <symbol id="camp" viewBox="0 0 24 24"><path d="M12 17C6 17 3 13 7 7l2 3q4-4 2-9 6 3 6 9l2-2q3 9-7 9zm-8 1 16 4m0-4L4 22"/></symbol>
+  <symbol id="shrine" viewBox="0 0 24 24"><path d="M12 1 8 7l4 5 4-5zM5 7v9H3v5h18v-5h-2V7M5 16h14M8 16v-3m8 3v-3"/></symbol>
+  <symbol id="trap" viewBox="0 0 24 24"><path d="M2 19 4 7l4 7 4-10 4 10 4-7 2 12z"/></symbol>
+  <symbol id="slime" viewBox="0 0 24 24"><path d="M2 16c4-4 1-12 10-12s6 8 10 12q2 4-4 4H6q-6 0-4-4zM9 12v2m6-2v2"/></symbol>
+  <symbol id="bat" viewBox="0 0 24 24"><path d="M1 5q6 0 8 6V7l3 3 3-3v4q2-6 8-6-2 4 0 10-6-2-7 3l-4 3-4-3q-1-5-7-3 2-6 0-10zm9 9 1 1m3-1-1 1"/></symbol>
+  <symbol id="goblin" viewBox="0 0 24 24"><path d="M6 8Q12 0 18 8l5-3-2 8-3 1-1 5-5 3-5-3-1-5-3-1-2-8zm2 3 2 2m4 0 2-2m-6 6h4"/></symbol>
+  <symbol id="skeleton" viewBox="0 0 24 24"><path d="M7 20v-4q-4-1-4-6a9 8 0 1 1 18 0q0 5-4 6v4zm3 0v-3m4 3v-3M7 10l3 2-2 1zm10 0-3 2 2 1z"/></symbol>
+  <symbol id="golem" viewBox="0 0 24 24"><path d="M3 6l9-4 9 4-2 12-7 4-7-4zm0 0 9 3 9-3M7 12l3 1m4 0 3-1m-7 5h4"/></symbol>
+  <symbol id="demon" viewBox="0 0 24 24"><path d="M2 2q6 7 10 4 4 3 10-4l-2 9-2 7-6 4-6-4-2-7zm5 9 3 2m4 0 3-2m-7 6 2-1 2 1"/></symbol>
+  <symbol id="warden" viewBox="0 0 24 24"><path d="m2 3 6 4 4-6 4 6 6-4-3 15-7 4-7-4zM4 10h16M8 13l2 1m4 0 2-1m-4 1v7"/></symbol>
+  <symbol id="abyss" viewBox="0 0 24 24"><path d="M1 12q11-16 22 0-11 16-22 0zM5 8 3 4m7 1V2m4 3V2m5 6 2-4M5 16l-2 4m7-1v3m4-3v3m5-6 2 4"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M2 4q5-2 10 2 5-4 10-2v15q-5-2-10 2-5-4-10-2zM12 6v15"/></symbol>
+  <symbol id="restart" viewBox="0 0 24 24"><path d="M3 5v6h6m-6 0a9 9 0 1 1 2 7"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h20m-7-6 7 6-7 6"/></symbol>
+  <symbol id="edge" viewBox="0 0 24 24"><path d="m12 2 8 10-8 10-8-10zM12 9v6m-3-3h6"/></symbol>
+  <symbol id="block" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+  <symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m17 7-3 7-7 3 3-7zM10 10l4 4M12 1v3m0 16v3M1 12h3m16 0h3"/></symbol>
+  <symbol id="traveler" viewBox="0 0 24 24"><path d="M5 13Q5 4 12 2q7 2 7 11l-3 2 5 6H3l5-6zM5 13l7-6 7 6m-11 2 4 2 4-2m-6-3v1m4-1v1"/></symbol>
+  <symbol id="wall" viewBox="0 0 24 24"><path d="M2 5h20v14H2zM2 12h20M8 5v7m8-7v7m-4 0v7"/></symbol>
+  <symbol id="hourglass" viewBox="0 0 24 24"><path d="M4 2h16M4 22h16M6 2v3c0 4 3 5 6 7-3 2-6 3-6 7v3M18 2v3c0 4-3 5-6 7 3 2 6 3 6 7v3M8 19l4-3 4 3M9 6h6"/></symbol>
+  <symbol id="ghost" viewBox="0 0 24 24"><path d="M3 21l1-11a8 8 0 0 1 16 0l1 11-5-3-4 4-4-4-5 3zM7 9l3 2m7-2-3 2"/></symbol>
+  <symbol id="leap" viewBox="0 0 24 24"><path d="m5 5 7 7-7 7m8-14 7 7-7 7"/></symbol>
+</svg>

@@ -361,3 +361,11 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# 项目运行时与本地环境
+venv/
+build/
+dist/
+.idea/
+*.db
+*.init.lock

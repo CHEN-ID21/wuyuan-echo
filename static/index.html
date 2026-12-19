@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f9f6eb">
+    <title>雾渊回响</title>
+    <link rel="icon" href="/static/assets/guardian.svg">
+    <link rel="stylesheet" href="/static/css/dungeon.css">
+</head>
+<body>
+    <main class="game-shell">
+        <header class="game-header">
+            <div class="brand"><i data-icon="door"></i><div><p class="eyebrow">迷雾探险</p><h1>雾渊回响</h1></div></div>
+            <nav class="header-actions" aria-label="游戏菜单">
+                <button id="daily-button"><i data-icon="compass"></i>每日挑战</button>
+                <button id="help-button"><i data-icon="book"></i>探索手册</button>
+                <button id="restart-button"><i data-icon="restart"></i>新的冒险</button>
+            </nav>
+        </header>
+        <div class="play-layout">
+            <section class="map-panel" aria-label="迷宫探索">
+                <section class="floor-panel" aria-label="冒险目标">
+                    <strong id="floor-name">准备进入迷宫</strong>
+                    <p id="floor-goal">深入六层，带着战利品归来。</p>
+                    <div class="floor-progress" id="floor-progress" aria-label="楼层进度"></div>
+                </section>
+                <div class="board-heading"><span><i data-icon="key"></i><span id="key-indicator">寻找钥匙</span></span><span id="explored-count">探索 0 / 64</span></div>
+                <div class="dungeon-container"><div class="grid-board" id="grid-board" aria-label="迷宫地图"></div></div>
+                <p class="map-legend"><span><i data-icon="edge"></i>可探索</span><span><i data-icon="block"></i>怪物封锁</span><span>数字提示四邻危险</span></p>
+            </section>
+            <aside class="adventure-panel" aria-label="角色与背包">
+                <section class="character-panel">
+                    <span id="class-portrait" class="character-portrait" data-class="guardian" aria-hidden="true"></span>
+                    <div class="character-info"><span class="section-label">你的探险者</span><h2 id="class-name">等待启程</h2><p id="class-skill">选择职业，踏入迷雾</p></div>
+                </section>
+                <section class="vitals-panel" aria-label="角色状态">
+                    <div class="health-heading"><span>生命值</span><span><strong id="val-hp">—</strong><span id="val-max-hp"></span></span></div>
+                    <meter id="hp-meter" min="0" max="1" value="1" aria-label="剩余生命"></meter>
+                    <div class="hud-panel">
+                        <div class="stat-shield"><i data-icon="shield"></i><span class="stat-label">护盾</span><strong id="val-shield">—</strong></div>
+                        <div class="stat-atk"><i data-icon="sword"></i><span class="stat-label">攻击</span><strong id="val-atk">—</strong></div>
+                        <div class="stat-gold"><i data-icon="gold"></i><span class="stat-label">金币</span><strong id="val-gold">—</strong></div>
+                        <div class="stat-energy"><i data-icon="energy"></i><span class="stat-label">能量</span><strong id="val-energy">—</strong></div>
+                    </div>
+                </section>
+                <section class="abilities-panel" aria-label="技能与背包">
+                    <div class="skill-heading"><h2 class="section-label">技能与补给</h2><button id="mastery-button">职业专精</button></div>
+                    <div class="action-bar">
+                        <button id="skill-button" disabled>职业技能</button>
+                        <button id="potion-button" disabled>药水</button>
+                        <button id="bomb-button" disabled>炸弹</button>
+                    </div>
+                    <p id="action-hint">点击菱形标记的石砖，开始探索。</p>
+                </section>
+                <section class="message-panel"><h2 class="section-label">地牢回响</h2><div class="log-panel" id="log-msg" role="status" aria-live="polite">选择职业，开启你的冒险。</div></section>
+                <section class="collection-panel"><h2 class="section-label">旅途祝福</h2><div id="relic-list">通往下一层时，选择一项祝福。</div></section>
+            </aside>
+        </div>
+        <footer class="game-footer">
+            <details class="journal">
+                <summary>冒险记录与排行榜</summary>
+                <ol id="history-list"></ol>
+                <h2>本机最佳冒险</h2>
+                <ul id="lb-list"></ul>
+                <section id="server-ranking" hidden>
+                    <h2>服务端排行榜</h2>
+                    <ul id="server-lb-list"></ul>
+                </section>
+            </details>
+            <p id="save-status" class="save-status"></p>
+        </footer>
+    </main>
+    <div id="game-modal" class="overlay" hidden>
+        <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+            <header class="cover">
+                <div>
+                    <p class="eyebrow">地牢探险</p>
+                    <p class="game-title">雾渊回响</p>
+                    <p class="premise">深入六层地牢，带着战利品归来。</p>
+                </div>
+                <img src="/static/assets/keep.svg" alt="">
+            </header>
+            <div class="modal-heading">
+                <h2 id="modal-title"></h2>
+                <button id="daily-entry"><i data-icon="compass"></i>每日挑战</button>
+            </div>
+            <p id="modal-desc"></p>
+            <div id="modal-actions"></div>
+        </section>
+    </div>
+    <script src="/static/js/dungeon.js"></script>
+</body>
+</html>
